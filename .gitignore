@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Microsoft Word temp files
+~$*.docx
+*.tmp
+
+# Packet Tracer backup / lock files
+*.pkt.bak
+
+# Editor folders
+.vscode/
+.idea/
